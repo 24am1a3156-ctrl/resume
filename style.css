@@ -1,0 +1,187 @@
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f7;
+    padding: 30px;
+    color: #333;
+}
+
+
+/* RESUME CONTAINER */
+
+.resume {
+    max-width: 850px;
+    margin: auto;
+    background-color: white;
+    padding: 35px;
+    box-shadow: 0 0 10px #ccc;
+}
+
+
+/* HEADER SECTION */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #17365d;
+    color: white;
+    padding: 25px;
+    gap: 20px;
+}
+
+.header-info {
+    flex: 1;
+}
+
+.header-info h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.header-info h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #dce6f1;
+}
+
+.header-info p {
+    color: white;
+    margin: 7px 0;
+    font-size: 14px;
+}
+
+
+/* PROFILE PHOTO */
+
+.profile-photo {
+    flex-shrink: 0;
+}
+
+.profile-photo img {
+    width: 120px;
+    height: 140px;
+    object-fit: cover;
+    border: 3px solid white;
+    border-radius: 8px;
+}
+
+
+/* SECTION STYLING */
+
+section {
+    margin-top: 25px;
+}
+
+section h2 {
+    color: #17365d;
+    font-size: 19px;
+    border-bottom: 2px solid #17365d;
+    padding-bottom: 7px;
+    margin-bottom: 12px;
+}
+
+section h3 {
+    font-size: 16px;
+    margin: 10px 0;
+    color: #333;
+}
+
+section p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* SKILLS LIST */
+
+ul {
+    padding-left: 25px;
+}
+
+ul li {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    padding: 15px;
+    background-color: #17365d;
+    color: white;
+}
+
+footer p {
+    color: white;
+    font-weight: bold;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .resume {
+        padding: 15px;
+    }
+
+    .header {
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .header-info h1 {
+        font-size: 19px;
+    }
+
+    .header-info h3 {
+        font-size: 14px;
+    }
+
+    .header-info p {
+        font-size: 12px;
+        overflow-wrap: anywhere;
+    }
+
+    .profile-photo img {
+        width: 90px;
+        height: 110px;
+    }
+}
+
+
+/* PRINT / PDF */
+
+@media print {
+
+    body {
+        background-color: white;
+        padding: 0;
+    }
+
+    .resume {
+        max-width: 100%;
+        box-shadow: none;
+        padding: 25px;
+    }
+
+    section {
+        page-break-inside: avoid;
+    }
+}
